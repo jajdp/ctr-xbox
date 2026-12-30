@@ -1,0 +1,61 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Crash Team Racing",
+  "wikidata": "Q834872",
+  "system": "PS1",
+  "type": "port",
+  "original": {
+    "region": "USA",
+    "serial": "SCUS-94426",
+    "sha1": "1bb785082def3fe25f6b46be06d4eaf33c5bc772",
+    "crc32": "9a742438",
+    "size": 605698800
+  },
+  "project": "CTRPad for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": [
+    "Sdl3",
+    "Mesa"
+  ],
+  "approach": "UWP port of CTRPad, the native 64-bit port on top of the CTR-ModSDK decompilation, with High Octane's widescreen and 60 FPS.",
+  "started": "2026-10-10",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/chrissotraidis/ctrpad"
+    },
+    {
+      "label": "Decompilation it builds on",
+      "url": "https://github.com/CTR-tools/CTR-ModSDK"
+    },
+    {
+      "label": "Widescreen and 60 FPS",
+      "url": "https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane"
+    }
+  ],
+  "help": [
+    "Finish the adventure and report how it went",
+    "Move back the interface that runs off the sides on some widescreen screens",
+    "Check the controller's rumble",
+    "Make it go on where it was when the console closes it in the background",
+    "Test it on an Xbox Series S"
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "racing",
+    "widescreen",
+    "60fps"
+  ],
+  "notes": "This is a port: the PC game is CTRPad, by chrissotraidis; the widescreen and the 60 FPS come from High Octane, by Rinnegatamante. This repository has what the Xbox needs, as a recipe to build it, with no executables. On two Series X consoles it is played with a controller, in 16:9 and in Spanish, at the original speed or at 60 FPS. Still to do: play it to the end. On some screens the interface runs off the sides. If the console closes it in the background, it starts over."
+}
